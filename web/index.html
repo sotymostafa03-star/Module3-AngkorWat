@@ -1,0 +1,114 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<title>Angkor Wat 3D - Module 3</title>
+
+<style>
+  :root { color-scheme: light dark; }
+
+  body {
+    margin: 0;
+    font: 14px/1.5 system-ui, sans-serif;
+    background: #12121a;
+    color: #e8e8ef;
+  }
+
+  header {
+    padding: .8rem 1rem;
+    background: #1c1c28;
+    border-bottom: 1px solid #333;
+  }
+
+  header h1 {
+    font-size: 1.2rem;
+    margin: 0;
+  }
+
+  header p {
+    margin: .3rem 0 0;
+    font-size: .85rem;
+    color: #a8a8b8;
+  }
+
+  #wrap { padding: 1rem; }
+
+  canvas {
+    border: 1px solid #444;
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+
+  button {
+    font: inherit;
+    padding: .4rem .8rem;
+    margin: .7rem .4rem 0 0;
+    cursor: pointer;
+  }
+
+  .hint {
+    font-size: .8rem;
+    color: #aaa;
+    max-width: 550px;
+  }
+
+  #status {
+    color: #8ed6a5;
+    font-size: .85rem;
+  }
+</style>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+
+<body>
+
+<header>
+  <h1>Angkor Wat 3D - Computer Graphics Module 3</h1>
+
+  <p>
+    Procedural Angkor Wat model with sandstone texture,
+    rendered using Three.js WebGL.
+  </p>
+</header>
+
+<div id="wrap">
+
+  <canvas id="c" width="512" height="512"></canvas>
+
+  <div>
+    <button id="export">Export PPM (512 x 512)</button>
+    <button id="wire">Toggle Wireframe</button>
+  </div>
+
+  <p id="status">Loading Angkor Wat model and texture...</p>
+
+  <p class="hint">
+    Drag with the mouse to rotate the model.
+    Scroll to zoom in and out.
+    Use the wireframe button to inspect the model geometry.
+  </p>
+
+  <p class="hint">
+    Model: data/angkor_wat.obj<br>
+    Texture: data/angkor_sandstone.ppm<br>
+    Renderer: Three.js WebGLRenderer
+  </p>
+
+</div>
+
+<script type="module" src="viewer.js"></script>
+
+</body>
+</html>

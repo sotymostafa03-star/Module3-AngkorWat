@@ -1,0 +1,7 @@
+__pycache__/
+out/
+*.pyc
+*.bak
+*~
+_tmp_selftest.*
+web/temple_three.ppm
